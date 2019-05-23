@@ -1,5 +1,5 @@
 There are two ways to interact with the sidechain:
-## 1) via custom_json
+### 1) via custom_json
 
 Send a custom_json operation to the Steem blockchain with the following parameters:
 
@@ -26,7 +26,7 @@ json:
 
 }]
 ```
-## 2) via transfer
+### 2) via transfer
 
 Transfer funds with the following json as memo:
 ```
