@@ -1,6 +1,6 @@
 To make an action available in your Smart Contract, you will need to hook up your code to the global variable actions. These actions can be synchronous or asynchronous.
 
-For example, if I want to have an action called addUser:
+For example, if I want to have an action called **addUser**:
 ```
 // synchronous version
 actions.addUser = (payload) => {
