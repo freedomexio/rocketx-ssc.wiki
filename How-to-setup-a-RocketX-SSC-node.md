@@ -20,7 +20,7 @@ You'll have to configure your node in order to make it listen to the Steem block
 (the following file is a pre-configuration that will listen to the sidechain id "mainnet1" and will start up a HTTP JSON RPC server listening on port 5000)
 ```
 {
-    "chainId": "mainnet1", // the id of the sidechain that the node will listen to
+    "chainId": "dappnet", // the id of the sidechain that the node will listen to
     "rpcNodePort": 5000, // port of the JSON RPC server that people will use to retrieve data from your node
     "dataDirectory": "./data/", // directory where is stored the database
     "databaseFileName": "database.db", // name of the file for the database
