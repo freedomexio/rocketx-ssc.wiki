@@ -17,7 +17,7 @@ To "install" the app, simply follow these steps:
 
 You'll have to configure your node in order to make it listen to the Steem blockchain, simply edit the config.json file:
 
-(the following file is a pre-configuration that will listen to the sidechain id "mainnet1" and will start up a HTTP JSON RPC server listening on port 5000)
+(the following file is a pre-configuration that will listen to the sidechain id "dappnet" and will start up a HTTP JSON RPC server listening on port 5000)
 ```
 {
     "chainId": "dappnet", // the id of the sidechain that the node will listen to
